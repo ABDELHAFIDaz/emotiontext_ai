@@ -22,3 +22,6 @@ models/*
 
 # Experiment tracking
 mlruns/
+
+# Environment variables
+.env
