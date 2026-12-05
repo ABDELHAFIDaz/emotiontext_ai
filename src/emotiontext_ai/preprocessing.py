@@ -16,7 +16,7 @@ from emotiontext_ai.config import (
 
 def create_tokenizer(train_texts):
     tokenizer = Tokenizer(
-        num_words=max_vocab_size
+        num_words=max_vocab_size,
         oov_token=oov_token
     )
 
